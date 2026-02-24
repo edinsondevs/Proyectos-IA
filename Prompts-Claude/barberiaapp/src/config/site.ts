@@ -6,15 +6,15 @@
 export const SITE_CONFIG = {
 	// --- Información del negocio ---
 	nombre: "Barbería El Maestro",
-	slogan: "Tu estilo, nuestra pasión",
+	slogan: "Tu estilo, nuestra pasión, ¡dale!",
 	descripcionCorta:
-		"Barbería profesional en Buenos Aires. Cortes modernos y clásicos, arreglo de barba y afeitado tradicional.",
+		"La mejor barbería de Buenos Aires. Metemos cortes modernos y clásicos, arreglo de barba y afeitado tradicional para que quedés re fachero.",
 
 	// --- Contacto ---
 	// Formato: código de país (549 para Argentina) + código de área + número
 	// Ejemplo: 5491155667788 → (011) 5566-7788
 	whatsappNumero: "5491100000000", // ← Reemplazá con tu número real
-	whatsappMensaje: "Hola%2C%20quisiera%20consultar%20por%20un%20turno",
+	whatsappMensaje: "Hola%2C%20che%20quería%20sacar%20un%20turno",
 
 	// --- Ubicación ---
 	direccion: "Av. Corrientes 1234, CABA, Buenos Aires, Argentina",
@@ -33,17 +33,17 @@ export const SITE_CONFIG = {
 	],
 
 	// --- Redes sociales ---
-	instagram: "https://instagram.com/barberiaelmaestro", // ← Reemplazá
-	facebook: "https://facebook.com/barberiaelmaestro", // ← Reemplazá
+	instagram: "https://instagram.com/barberiaelmaestro", 
+	facebook: "https://facebook.com/barberiaelmaestro", 
 
 	// --- SEO ---
 	seoTitulo:
 		"Barbería El Maestro - Cortes de cabello y barba para caballeros | Buenos Aires",
-	seoDescripcion:
+	seoDescription:
 		"Barbería profesional en Buenos Aires, Argentina. Cortes de cabello modernos y clásicos, arreglo de barba y afeitado tradicional. Atención personalizada con los mejores barberos.",
 	seoKeywords:
 		"barbería buenos aires, corte de pelo hombre buenos aires, barbero profesional, afeitado clásico, corte de barba CABA",
-	seoUrl: "https://barberiaelmaestro.com.ar", // ← Reemplazá con tu dominio
+	seoUrl: "https://barberiaelmaestro.com.ar", 
 
 	// --- Reseñas de Google Maps (Manual) ---
 	// Podés copiar las mejores reseñas de tu perfil de Google My Business
@@ -53,7 +53,7 @@ export const SITE_CONFIG = {
 			nombre: "Matías Rodríguez",
 			rol: "Reseña de Google",
 			comentario:
-				"Excelente atención y el local es de primera. Los barberos son unos genios, me hicieron el corte justo como quería. Muy recomendable.",
+				"Re buena la atención y el local es de primera. Los barberos son unos genios, me hicieron el corte posta como quería. Re recomendable.",
 			inicial: "M",
 			rating: 5,
 		},
@@ -62,7 +62,7 @@ export const SITE_CONFIG = {
 			nombre: "Santiago Pérez",
 			rol: "Reseña de Google",
 			comentario:
-				"La mejor barbería de la zona. El servicio de toalla caliente para la barba es increíble. Un 10/10.",
+				"La mejor barbería del barrio, por lejos. El servicio de toalla caliente para la barba es una locura, un 10 de 10.",
 			inicial: "S",
 			rating: 5,
 		},
@@ -71,7 +71,7 @@ export const SITE_CONFIG = {
 			nombre: "Lucas Fernández",
 			rol: "Reseña de Google",
 			comentario:
-				"Ambiente muy copado, buena música y mejores cortes. Vale cada peso.",
+				"Ambiente re copado, buena música y los mejores cortes. Vale cada mango.",
 			inicial: "L",
 			rating: 5,
 		},
@@ -80,9 +80,9 @@ export const SITE_CONFIG = {
 			nombre: "Agustín Morales",
 			rol: "Reseña de Google",
 			comentario:
-				"Súper profesionales, prolijidad máxima. Ya tengo mi turno para el mes que viene.",
+				"Súper prolijos los pibes, unos profesionales de verdad. Ya tengo mi turno para el mes que viene, ni ahí me lo pierdo.",
 			inicial: "A",
-			rating: 4, // ← Aquí podés cambiarlo a 4, 3, etc.
+			rating: 5,
 		},
 	],
 } as const;

@@ -1,8 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { SITE_CONFIG, WHATSAPP_URL } from "@/config/site";
+import { SITE_CONFIG } from "@/config/site";
 import { CalendarCheck, ChevronDown } from "lucide-react";
+import Barbero from "@/images/barbero.webp";
 
 export default function HeroSection() {
 	return (
@@ -13,7 +14,7 @@ export default function HeroSection() {
 			{/* Imagen de fondo con overlay */}
 			<div className='absolute inset-0 z-0'>
 				<Image
-					src='https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1920&q=80&fm=webp'
+					src={Barbero}
 					alt='Interior de barbería profesional'
 					fill
 					priority
